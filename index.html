@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>北3条東13丁目 ｜ 豊畑方面</title>
+<style>
+body{margin:0;background:#243647;color:#fff;font:14px system-ui}
+canvas{display:block;touch-action:none}
+header,nav,footer,#loading{position:fixed;background:#112333e8;border-radius:12px;padding:12px 16px;box-shadow:0 4px 18px #0002}
+header{top:16px;left:16px}strong{display:block;font-size:19px;margin-bottom:4px}
+b{background:#c63137;padding:1px 7px;border-radius:4px;margin-right:6px}
+nav{bottom:24px;left:50%;transform:translateX(-50%);display:flex;gap:6px;padding:7px;white-space:nowrap}
+button,select,input{font:inherit;color:white;background:#344857;border:0;padding:7px 10px;border-radius:7px;cursor:pointer;color-scheme:dark}
+button:hover,button[aria-pressed=true]{background:#197e83}
+footer{right:16px;top:16px;padding:8px}small{position:fixed;bottom:1px;right:5px;text-shadow:0 1px 3px black}
+#loading{top:45%;left:50%;transform:translateX(-50%)}
+@media(max-width:610px){footer{top:105px;left:16px;right:auto}button,input,select{font-size:12px;padding:7px}}
+</style>
+<main></main>
+<header><strong>北3条東13丁目</strong><b>東6</b>豊畑方面　北海道中央バス</header>
+<footer>
+      <select id="preset" aria-label="天候">
+        <option>快晴</option><option>晴れ</option><option>薄曇り</option>
+        <option>曇り</option><option>雨</option><option>霧</option>
+      </select>
+      <input aria-label="日付（日本時間）" type="date" id="date" min="1900-01-01" max="2099-12-31">
+      <input aria-label="時刻（日本時間）" type="time" id="time">
+<span id="solar" hidden></span></footer>
+<nav><button id="front">バス停</button><button id="wide">全景</button><button id="path" aria-pressed="false">走行ルート</button></nav>
+<small>地図データ　国土地理院 基盤地図情報を加工</small>
+<div id="loading">道路と空を読み込み中…</div>
+<script type="module">
+import('./main.js').catch(e=>document.querySelector('#loading').textContent=e.message)
+</script></html>

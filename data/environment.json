@@ -1,0 +1,60 @@
+{
+  "center": [
+    43.06555722,
+    141.38004444
+  ],
+  "bearing": 0,
+  "weather": {
+    "preset": 1,
+    "coverage": 0.32,
+    "density": 0.75,
+    "base": 1100,
+    "depth": 430,
+    "speed": 1,
+    "wind": 245,
+    "velocity": 4,
+    "kind": 0,
+    "simple": false
+  },
+  "clock": {
+    "date": "2026-09-09",
+    "time": "14:30",
+    "rate": 60,
+    "live": false,
+    "paused": true
+  },
+  "curb": {
+    "height": 0.18,
+    "walk": 0.17,
+    "width": 0.26,
+    "length": 0.8,
+    "bevel": 0.03,
+    "joint": 0.01,
+    "low": 0.02,
+    "transition": 1.5,
+    "chips": 36,
+    "grass": 32,
+    "walkGrass": 23,
+    "poleGrass": 65,
+    "grassKind": 0,
+    "grassDensity": 100,
+    "grassHeight": 100,
+    "pattern": 8
+  },
+  "display": {
+    "buildings": false,
+    "normals": true,
+    "normal": 1,
+    "roughness": 1,
+    "reflection": 0.18,
+    "wetReflection": 0.25,
+    "wetRoughness": 0.82,
+    "headBobAmount": 1,
+    "scale": 1,
+    "ao": true,
+    "shadow": true,
+    "grid": false,
+    "wire": false
+  },
+  "repairs": []
+}
